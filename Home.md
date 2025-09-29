@@ -3,7 +3,7 @@ Welcome to the teriyaki-chasers wiki!
 
 1. [[Getting Started]]
 
-2. Model and Engine
-3. APIs and Controller
-4. View UI/UX
-5. Team Roster
+2. [[Model and Engine]]
+3. [[APIs and Controller]]
+4. [[View UI UX]]
+5. [[Team Roster]]
