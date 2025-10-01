@@ -3,7 +3,7 @@ List and provide a link to all 3rd-party tools, libraries, SDKs, and/or APIs you
 don't need to list libraries that will be installed automatically as dependencies when installing the libraries you rely on directly. 
 List both front-end and back-end dependencies. [Sample Getting Started wiki](https://github.com/videolan/vlc-ios)
 
-
+# 3rd Party Dependencies
 [potential api for maps - check maps tutorial]
 
 
@@ -12,4 +12,4 @@ List both front-end and back-end dependencies. [Sample Getting Started wiki](htt
 
 
 
-image/sound classification
+image/sound classification: insert two
