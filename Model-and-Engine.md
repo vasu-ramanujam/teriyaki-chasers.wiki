@@ -3,7 +3,8 @@ Put a copy of your Storymap here.
 List all components of your engine architectures and how they tie together. Draw a block diagram showing your data and control flows in the engine. 
 For each block, describe how the functionalities will be implemented. If your app doesn't have its own engine, describe how you will use the platform- or 3rd-party SDKs to build your app. You can use your engine architecture slides from this assignment, but they must be accompanied by descriptive explanation. [Sample Model and Engine wiki](https://github.com/jvelez320/StatTrack/wiki/2.-Model-and-Engine)
 
-<img width="1000" height="600" alt="Story Map - FINAL" src="https://github.com/user-attachments/assets/56ec75a7-5516-44c4-8ef3-cf806821b79c" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d5a30f6a-95d5-46d1-bb12-6bfe4e5121d6" />
+
 
 
 To finish trello board:
