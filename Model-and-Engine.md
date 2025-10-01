@@ -3,6 +3,30 @@ Put a copy of your Storymap here.
 List all components of your engine architectures and how they tie together. Draw a block diagram showing your data and control flows in the engine. 
 For each block, describe how the functionalities will be implemented. If your app doesn't have its own engine, describe how you will use the platform- or 3rd-party SDKs to build your app. You can use your engine architecture slides from this assignment, but they must be accompanied by descriptive explanation. [Sample Model and Engine wiki](https://github.com/jvelez320/StatTrack/wiki/2.-Model-and-Engine)
 
+To finalize story map:
+- reformat @vasu
+- copy/paste here @vasu
+
+To finish trello board:
+[each card requires (a) title that matches story map (b) acceptance criteria (c) implementation details (d) skeletal product label]
+
+tbd: assign sprints and members to cards
+- @vasu view sighting pin information card
+- GPS Coordinates (stage 2) - Xiaolan
+- Animal info retrieval (stage 3) - Edgar
+- Post sighting pin (stage 4) - Alvin
+- view User dashboard - Xingge
+
+
+To finalize engine architecture:
+- add specific image/sound classification apis @edgar
+- add the specific wiki/scraping api @owen
+- add database?
+- colors / formatting @vasu
+- descriptive paragraph of how the blocks tie together @xiaolan
+
+## Database 
+- not necessary for now? will ask teacher tmrw
 
 ## Routing Architecture
 The application uses the [Google Maps SDK](https://developers.google.com/maps/documentation/ios-sdk) ([github](https://github.com/googlemaps/ios-maps-sdk)) for iOS to render the map and capture user interactions. Users select waypoints (animal sightings) by tapping on the map, which are collected and stored as geographic coordinates when other users upload sightings. The app will recommend sightings near the user’s currently selected sighting by combining the user’s preferences, sighting history, and data stored about other user sightings nearby. Upon selecting multiple sightings (waypoints), the app sends these coordinates to the [Google Directions API](https://developers.google.com/maps/documentation/directions/overview), which calculates the optimal route and returns an encoded polyline. The app then decodes this polyline, constructs a GMSPolyline object, and overlays it on the map to visually represent the route between the selected waypoints.
@@ -11,15 +35,19 @@ The application uses the [Google Maps SDK](https://developers.google.com/maps/do
 ## AR Kit
 - finalized sdk here
 For each block, describe how the functionalities will be implemented.
-@ishika add description here
+@ishika, @alvin  add description here
 
 ## Image Classification API -- ???
-
+@edgar
 
 
 ## Sound Classification API -- ???
+@xingge
 
 ## Wiki/Web Server -- ???
 - how are we scraping the specific data we need @backend
+@owen
+
+
 
 # other apis and sdks and parts of the engine
