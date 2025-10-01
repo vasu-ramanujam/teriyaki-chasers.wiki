@@ -12,4 +12,4 @@ List both front-end and back-end dependencies. [Sample Getting Started wiki](htt
 - whichever AR SDK we use
 - image classification: 
 - sound classification:
-- wiki/web scraping: or preprocessing SDK
+- [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
