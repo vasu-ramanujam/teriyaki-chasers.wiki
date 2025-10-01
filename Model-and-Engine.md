@@ -11,7 +11,7 @@ The application uses the [Google Maps SDK](https://developers.google.com/maps/do
 ## AR Kit
 - finalized sdk here
 For each block, describe how the functionalities will be implemented.
-
+@ishika add description here
 
 ## Image Classification API -- ???
 
