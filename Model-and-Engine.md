@@ -44,9 +44,8 @@ For each block, describe how the functionalities will be implemented.
 ## Sound Classification API -- ???
 @xingge
 
-## Wiki/Web Server -- ???
-- how are we scraping the specific data we need @backend
-@owen
+## Animal Information Retrieval
+Once the application has successfully classified the animal in question (via image/sound), the species name of the animal can be used to make a request to the [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/). The API can return a summary of that species' page or the entire HTML of the page which can be parsed for the desired information if the summary does not contain it. The summary API endpoint will contain a link to an image for that page, which can also be retrieved and displayed to the user.
 
 
 
