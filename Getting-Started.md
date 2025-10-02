@@ -60,7 +60,10 @@ isort app/
 - [Google Maps SDK](https://developers.google.com/maps/documentation/ios-sdk) ([GitHub link](https://github.com/googlemaps/ios-maps-sdk))
 - [Google Directions API](https://developers.google.com/maps/documentation/directions/overview)
 - whichever AR SDK we use
-- image classification: 
-- sound classification:
+- image classification:
+  - OpenAI API
+  - iNaturalist API
+- sound classification (also start with Open API):
+  - iNaturalist API
 - [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
 
