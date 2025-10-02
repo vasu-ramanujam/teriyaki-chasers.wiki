@@ -8,27 +8,6 @@ We built the engine to follow our story map end-to-end—Find/Observe → Route 
 For identification (Stage 3), the device uploads an image or audio clip to the Server, which sends it to the OpenAI API for a first-pass classification. If the top score clears a threshold, the server returns a high-confidence top-k result; otherwise we cascade by modality to iNaturalist (image) or NatureLM (audio), fuse scores, and only fall back to mock data for demo/offline cases. Once a species is confirmed, the server fetches a factsheet from the Wikipedia REST API (or other sources), writes the sighting to the Database, and returns the species card to the device—unlocking flashcards, updating XP/levels, and enabling share/group flows from the story map. In short, control flows left-to-right through device → server → adapters, while data flows back as routes, pins, IDs, and info cards that drive the MVP and stretch experiences.
 
 
-To finish trello board:
-[each card requires (a) title that matches story map (b) acceptance criteria (c) implementation details (d) skeletal product label]
-
-tbd: assign sprints and members to cards
-- @vasu view sighting pin information card
-- GPS Coordinates (stage 2) - Xiaolan
-- Animal info retrieval (stage 3) - Edgar
-- Post sighting pin (stage 4) - Alvin
-- view User dashboard - Xingge
-
-
-To finalize engine architecture:
-- add specific image/sound classification apis @edgar
-- add the specific wiki/scraping api @owen
-- add database?
-- colors / formatting @vasu
-- descriptive paragraph of how the blocks tie together @xiaolan
-
-## Database 
-- not necessary for now? will ask teacher tmrw
-
 ## Routing Architecture
 The application uses the [Google Maps SDK](https://developers.google.com/maps/documentation/ios-sdk) ([github](https://github.com/googlemaps/ios-maps-sdk)) for iOS to render the map and capture user interactions. Users select waypoints (animal sightings) by tapping on the map, which are collected and stored as geographic coordinates when other users upload sightings. The app will recommend sightings near the user’s currently selected sighting by combining the user’s preferences, sighting history, and data stored about other user sightings nearby. Upon selecting multiple sightings (waypoints), the app sends these coordinates to the [Google Directions API](https://developers.google.com/maps/documentation/directions/overview), which calculates the optimal route and returns an encoded polyline. The app then decodes this polyline, constructs a GMSPolyline object, and overlays it on the map to visually represent the route between the selected waypoints.
 
