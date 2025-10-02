@@ -1,7 +1,18 @@
-APIs and Controller (15% of Project Documentation grade): 
-describe how your front-end would communicate with your engine: 
-list and describe your APIs. 
-You can change the APIs later, but you should start thinking about and designing how your front end will communicate with your engine. 
-Your engine can be hosted on a back-end server or live on the front end, as part of or alongside your app. If you're using existing OS subsystem(s) or 3rd-party SDK(s) to implement your engine, describe how you will interact with these. [Sample APIs and Controller wiki](https://github.com/BenjaminEstell/RizzLabzz/wiki/APIs-and-Controller)
+## Table of Contents
+1. [Custom API endpoints](#custom-api-endpoints)
+   - [Auth](#auth)
+   - [Users](#users)
+   - [Species](#species)
+   - [Sightings](#sightings)
+   - [Media](#media)
+   - [Search/Explore](#search/explore)
+2. [Third-Party APIs](#third-party)
 
-@alvin, ran: add here
+### Custom API endpoints
+#### Auth
+- **POST v1/auth/register**
+
+
+
+
+
