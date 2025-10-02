@@ -22,7 +22,8 @@ Our image/audio identification system uses a fine-tuned fallback approach to ens
 
 
 <img width="897" height="508" alt="Screenshot 2025-10-01 at 22 18 29" src="https://github.com/user-attachments/assets/971c7a86-e686-48ec-b522-85a8f78e4378" />
-<img width="1200" height="400" alt="opengraph-www-6a1b6ade0db9a308469bc50d50102b8e9970950423b37a5a2136d4c1f4a53860" src="https://github.com/user-attachments/assets/c92e17aa-7440-4824-a2a2-ecadee3f2c9f" />
+<img width="814" height="265" alt="image" src="https://github.com/user-attachments/assets/c0e87a40-1dda-442c-aed2-d6c7e41d4c0e" />
+
 However, when OpenAI's confidence is insufficient or the API fails entirely, we leverage specialized wildlife APIs as fallbacks: iNaturalist API for image identification (community-verified wildlife database) and NatureLM Audio API for audio identification (real-time BirdNET technology with confidence scores and location-based probability). This approach ensures we always return the most accurate identification possible by comparing results and choosing the highest confidence score. 
 <br><br>
 As a final fallback for development and testing, we return mock data when all APIs fail, maintaining a consistent user experience while providing real AI-powered identification in production. This architecture balances cost-effectiveness (OpenAI only when needed), accuracy (specialized APIs for wildlife), and reliability (multiple fallbacks) to deliver the best possible species identification for our Animal Explorer app.
