@@ -3,6 +3,28 @@ List and provide a link to all 3rd-party tools, libraries, SDKs, and/or APIs you
 don't need to list libraries that will be installed automatically as dependencies when installing the libraries you rely on directly. 
 List both front-end and back-end dependencies. [Sample Getting Started wiki](https://github.com/videolan/vlc-ios)
 
+## To Do before Assignment Submission 10/2 6PM:
+
+- [ ] fix User Database card on Trello
+- [ ] add sprints to Trello cards
+- [ ] add users based on teams to trello cards
+- [ ] add API / controller information 
+- [ ] 
+
+# 3rd Party Dependencies
+
+- [Google Maps SDK](https://developers.google.com/maps/documentation/ios-sdk) ([GitHub link](https://github.com/googlemaps/ios-maps-sdk))
+- [Google Directions API](https://developers.google.com/maps/documentation/directions/overview)
+- **INSERT: SDK used for AR**
+- image classification:
+  - [OpenAI API (Image)](https://platform.openai.com/docs/guides/images-vision?api-mode=responses)  
+  - [iNaturalist API](https://www.inaturalist.org/pages/api+reference)
+- sound classification (also start with Open API):
+  - [OpenAI API (Audio)](https://platform.openai.com/docs/guides/audio)  
+  - [BirdWeather API](https://app.birdweather.com/api/) 
+- [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
+
+
 ## Quick Start
 
 ### Backend Setup
@@ -52,19 +74,4 @@ pytest
 black app/
 isort app/
 ```
-
-# 3rd Party Dependencies
-[potential api for maps - check maps tutorial]
-
-
-- [Google Maps SDK](https://developers.google.com/maps/documentation/ios-sdk) ([GitHub link](https://github.com/googlemaps/ios-maps-sdk))
-- [Google Directions API](https://developers.google.com/maps/documentation/directions/overview)
-- whichever AR SDK we use
-- image classification:
-  - [OpenAI API (Image)](https://platform.openai.com/docs/guides/images-vision?api-mode=responses)  
-  - [iNaturalist API](https://www.inaturalist.org/pages/api+reference)
-- sound classification (also start with Open API):
-  - [OpenAI API (Audio)](https://platform.openai.com/docs/guides/audio)  
-  - [BirdWeather API](https://app.birdweather.com/api/) 
-- [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
 
