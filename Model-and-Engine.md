@@ -38,7 +38,7 @@ The application uses the [Google Maps SDK](https://developers.google.com/maps/do
 For each block, describe how the functionalities will be implemented.
 @ishika, @alvin  add description here
 
-## Image Classification API (Potential Combination with sound)
+## Animal Classification
 <img width="886" height="300" alt="Screenshot 2025-10-01 at 22 39 36" src="https://github.com/user-attachments/assets/bd135ad9-4631-4d78-953c-7676dd8af6ab" />
 Our image/audio identification system uses a fine-tuned fallback approach to ensure reliable species identification. The workflow begins by sending user-uploaded images or audio files to OpenAI's GPT-4 Vision API (for photos) or Whisper + GPT-4 (for audio) as the primary identification service. If OpenAI returns a high confidence result (≥80%), we immediately return that identification to the user. 
 
@@ -49,14 +49,5 @@ However, when OpenAI's confidence is insufficient or the API fails entirely, we 
 <br><br>
 As a final fallback for development and testing, we return mock data when all APIs fail, maintaining a consistent user experience while providing real AI-powered identification in production. This architecture balances cost-effectiveness (OpenAI only when needed), accuracy (specialized APIs for wildlife), and reliability (multiple fallbacks) to deliver the best possible species identification for our Animal Explorer app.
 
-
-
-## Sound Classification API -- ???
-@xingge
-
 ## Animal Information Retrieval
 Once the application has successfully classified the animal in question (via image/sound), the species name of the animal can be used to make a request to the [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/). The API can return a summary of that species' page or the entire HTML of the page which can be parsed for the desired information if the summary does not contain it. The summary API endpoint will contain a link to an image for that page, which can also be retrieved and displayed to the user.
-
-
-
-# other apis and sdks and parts of the engine
