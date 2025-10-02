@@ -1,7 +1,7 @@
 # Story Map
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d5a30f6a-95d5-46d1-bb12-6bfe4e5121d6" />
 # Engine Architecture
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/9a9d28d5-1bba-4b7f-99c5-d34220178784" />
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/9a9d28d5-1bba-4b7f-99c5-d34220178784" />
 
 List all components of your engine architectures and how they tie together. Draw a block diagram showing your data and control flows in the engine. 
 For each block, describe how the functionalities will be implemented. they must be accompanied by descriptive explanation. [Sample Model and Engine wiki](https://github.com/jvelez320/StatTrack/wiki/2.-Model-and-Engine)
