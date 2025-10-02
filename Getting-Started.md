@@ -3,6 +3,55 @@ List and provide a link to all 3rd-party tools, libraries, SDKs, and/or APIs you
 don't need to list libraries that will be installed automatically as dependencies when installing the libraries you rely on directly. 
 List both front-end and back-end dependencies. [Sample Getting Started wiki](https://github.com/videolan/vlc-ios)
 
+## Quick Start
+
+### Backend Setup
+
+1. **Install Dependencies**
+   ```bash
+   cd backend
+   python3 -m venv .venv
+   source .venv/bin/activate
+   pip install -r requirements.txt
+   ```
+
+2. **Database Setup**
+   ```bash
+   # Install PostgreSQL with PostGIS
+   brew install postgresql postgis
+   brew services start postgresql
+   
+   # Create database
+   createdb animal_explorer
+   psql -d animal_explorer -c "CREATE EXTENSION IF NOT EXISTS postgis;"
+   ```
+
+3. **Environment Configuration**
+   ```bash
+   cp env.example .env
+   # Edit .env with your database URL and API keys
+   ```
+
+4. **Run Backend**
+   ```bash
+   uvicorn app.main:app --reload --port 8000
+   ```
+
+### Backend Development
+```bash
+# Install development dependencies
+pip install alembic httpx black isort
+
+# Run database migrations
+alembic upgrade head
+
+# Run tests
+pytest
+
+# Format code
+black app/
+isort app/
+
 # 3rd Party Dependencies
 [potential api for maps - check maps tutorial]
 
@@ -13,3 +62,4 @@ List both front-end and back-end dependencies. [Sample Getting Started wiki](htt
 - image classification: 
 - sound classification:
 - [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
+
