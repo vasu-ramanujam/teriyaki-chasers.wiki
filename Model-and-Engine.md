@@ -13,9 +13,7 @@ The application uses the [Google Maps SDK](https://developers.google.com/maps/do
 
 
 ## AR Kit
-- finalized sdk here
-For each block, describe how the functionalities will be implemented.
-@ishika, @alvin  add description here
+We are implementing the AR functionality using Unity with AR Foundation, which allows us to build once in Unity and deploy across both iOS and Android. Within our app, the navigation starts in a 2D map view where users can select a sighting pin. Once a pin is selected, the system displays the route similar to Google Maps, and a bottom button appears to switch into AR mode. When the user taps this option, the Unity engine activates the device camera and overlays the route directly onto the real-world surroundings using AR Foundation’s plane detection and anchors. As the user navigates, the AR system continuously tracks their position and orientation to ensure arrows and path markers remain aligned with the environment. Additionally, we implement a flashcard functionality: at pre-defined GPS or visual anchor points along the route, AR Foundation triggers an overlay card that provides extra information or context about the sighting. This ensures users not only navigate intuitively but also engage with educational or contextual content in real time. Our AR engine interacts directly with the mapping module (for live route data) and the UI module (for displaying the toggle button and flashcards), ensuring a smooth switch between map and AR navigation modes.
 
 ## Animal Classification
 <img width="886" height="300" alt="image" src="https://github.com/user-attachments/assets/467c4667-cf05-41e6-93ec-d11566322e1b" />
