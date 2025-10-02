@@ -11,6 +11,7 @@
 ### Custom API endpoints
 #### Auth
 - **POST v1/auth/register**
+  - Register a new account, return user info and tokens
 
 
 
