@@ -47,6 +47,7 @@ Our image/audio identification system uses a fine-tuned fallback approach to ens
 However, when OpenAI's confidence is insufficient or the API fails entirely, we leverage specialized wildlife APIs as fallbacks: iNaturalist API for image identification (community-verified wildlife database) and BirdWeather API for audio identification (real-time BirdNET technology with confidence scores and location-based probability). This approach ensures we always return the most accurate identification possible by comparing results and choosing the highest confidence score. 
 
 
+
 As a final fallback for development and testing, we return mock data when all APIs fail, maintaining a consistent user experience while providing real AI-powered identification in production. This architecture balances cost-effectiveness (OpenAI only when needed), accuracy (specialized APIs for wildlife), and reliability (multiple fallbacks) to deliver the best possible species identification for our Animal Explorer app.
 
 
