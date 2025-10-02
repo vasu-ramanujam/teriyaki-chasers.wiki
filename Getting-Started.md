@@ -6,8 +6,8 @@ List both front-end and back-end dependencies. [Sample Getting Started wiki](htt
 ## To Do before Assignment Submission 10/2 6PM:
 
 - [x] fix User Database card on Trello
-- [ ] add sprints to Trello cards
-- [ ] add users based on teams to trello cards
+- [x] add sprints to Trello cards
+- [x] add users based on teams to trello cards
 - [ ] add API / controller information 
 - [ ] Model and Engine: add AR information
 
