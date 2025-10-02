@@ -61,9 +61,10 @@ isort app/
 - [Google Directions API](https://developers.google.com/maps/documentation/directions/overview)
 - whichever AR SDK we use
 - image classification:
-  - OpenAI API
-  - iNaturalist API
+  - [OpenAI API (Image)](https://platform.openai.com/docs/guides/images-vision?api-mode=responses)  
+  - [iNaturalist API](https://www.inaturalist.org/pages/api+reference)
 - sound classification (also start with Open API):
-  - BirdWeather API
+  - [OpenAI API (Audio)](https://platform.openai.com/docs/guides/audio)  
+  - [BirdWeather API](https://app.birdweather.com/api/) 
 - [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
 
