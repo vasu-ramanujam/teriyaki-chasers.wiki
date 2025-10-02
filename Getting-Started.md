@@ -3,13 +3,6 @@ List and provide a link to all 3rd-party tools, libraries, SDKs, and/or APIs you
 don't need to list libraries that will be installed automatically as dependencies when installing the libraries you rely on directly. 
 List both front-end and back-end dependencies. [Sample Getting Started wiki](https://github.com/videolan/vlc-ios)
 
-## To Do before Assignment Submission 10/2 6PM:
-
-- [x] fix User Database card on Trello
-- [x] add sprints to Trello cards
-- [x] add users based on teams to trello cards
-- [ ] add API / controller information 
-- [ ] Model and Engine: add AR information
 
 # 3rd Party Dependencies
 
