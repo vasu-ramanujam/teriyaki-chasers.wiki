@@ -9,7 +9,7 @@ List both front-end and back-end dependencies. [Sample Getting Started wiki](htt
 - [ ] add sprints to Trello cards
 - [ ] add users based on teams to trello cards
 - [ ] add API / controller information 
-- [ ] 
+- [ ] Model and Engine: add AR information
 
 # 3rd Party Dependencies
 
