@@ -1,10 +1,11 @@
 # Story Map
 <img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/d5a30f6a-95d5-46d1-bb12-6bfe4e5121d6" />
-# Engine Architecture
-<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/9a9d28d5-1bba-4b7f-99c5-d34220178784" />
 
-List all components of your engine architectures and how they tie together. Draw a block diagram showing your data and control flows in the engine. 
-For each block, describe how the functionalities will be implemented. they must be accompanied by descriptive explanation. [Sample Model and Engine wiki](https://github.com/jvelez320/StatTrack/wiki/2.-Model-and-Engine)
+# Engine Architecture
+<img width="900" height="430" alt="image" src="https://github.com/user-attachments/assets/9a9d28d5-1bba-4b7f-99c5-d34220178784" />
+We built the engine to follow our story map end-to-end—Find/Observe → Route → Identify → Post/Interact—with the user device at the center and a lightweight main handler driving the UI (map, capture, route, AR, post). When we browse or filter sightings (Stage 1), the device calls our server, which queries the database for pins in the current bbox/time/species window and returns GeoJSON to render. If we want directions (Stage 2), the device requests a route from the maps SDK and, when AR is toggled, ARKit overlays arrows and the animal card at waypoints. When we post a sighting (Stage 4), the device sends it back to the server, which writes to the database, updates the gallery/XP, and enforces privacy so the map and dashboard stay in sync.
+
+For identification (Stage 3), the device uploads an image or audio clip to the Server, which sends it to the OpenAI API for a first-pass classification. If the top score clears a threshold, the server returns a high-confidence top-k result; otherwise it cascades by modality to iNaturalist (image) or NatureLM (audio). If neither returns a usable candidate, the server falls back to Mock Data for demo/offline paths. Once a species is confirmed, the server fetches a factsheet from the Wikipedia REST API (or other sources), writes the sighting to the Database, and returns the species card to the device—unlocking flashcards, updating XP/levels, and enabling share/group flows from the story map. In short, control flows left-to-right through device → server → adapters, while data flows back as routes, pins, IDs, and info cards that drive the MVP and stretch experiences.
 
 
 To finish trello board:
