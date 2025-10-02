@@ -18,7 +18,8 @@ For each block, describe how the functionalities will be implemented.
 @ishika, @alvin  add description here
 
 ## Animal Classification
-<img width="886" height="300" alt="Screenshot 2025-10-01 at 22 39 36" src="https://github.com/user-attachments/assets/bd135ad9-4631-4d78-953c-7676dd8af6ab" />
+<img width="886" height="300" alt="image" src="https://github.com/user-attachments/assets/467c4667-cf05-41e6-93ec-d11566322e1b" />
+
 Our image/audio identification system uses a fine-tuned fallback approach to ensure reliable species identification. The workflow begins by sending user-uploaded images or audio files to OpenAI's GPT-4 Vision API (for photos) or NatureLM Audio API + GPT-4 (for audio) as the primary identification service. If OpenAI returns a high confidence result (≥80%), we immediately return that identification to the user. 
 
 
