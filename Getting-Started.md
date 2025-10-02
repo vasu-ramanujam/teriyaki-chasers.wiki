@@ -21,7 +21,7 @@ List both front-end and back-end dependencies. [Sample Getting Started wiki](htt
   - [iNaturalist API](https://www.inaturalist.org/pages/api+reference)
 - sound classification (also start with Open API):
   - [OpenAI API (Audio)](https://platform.openai.com/docs/guides/audio)  
-  - [BirdWeather API](https://app.birdweather.com/api/) 
+  - [NatureLM API](https://earthspecies.github.io/naturelm-audio-demo/) 
 - [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
 
 
