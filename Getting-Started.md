@@ -64,6 +64,6 @@ isort app/
   - OpenAI API
   - iNaturalist API
 - sound classification (also start with Open API):
-  - iNaturalist API
+  - BirdWeather API
 - [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
 
