@@ -51,6 +51,7 @@ pytest
 # Format code
 black app/
 isort app/
+```
 
 # 3rd Party Dependencies
 [potential api for maps - check maps tutorial]
