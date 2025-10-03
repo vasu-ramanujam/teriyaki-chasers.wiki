@@ -5,7 +5,7 @@ Documentation on how to build and run your project.
 
 - [Google Maps SDK](https://developers.google.com/maps/documentation/ios-sdk) ([GitHub link](https://github.com/googlemaps/ios-maps-sdk))
 - [Google Directions API](https://developers.google.com/maps/documentation/directions/overview)
-- **INSERT: SDK used for AR**
+- Unity with AR foundation
 - image classification:
   - [OpenAI API (Image)](https://platform.openai.com/docs/guides/images-vision?api-mode=responses)  
   - [iNaturalist API](https://www.inaturalist.org/pages/api+reference)
