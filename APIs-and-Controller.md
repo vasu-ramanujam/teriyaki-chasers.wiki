@@ -1,10 +1,10 @@
 ## Table of Contents
 1. [Custom API endpoints](#custom-api-endpoints)
    - [Auth](#auth)
-   - [Users](#users)
+   - [User](#user)
    - [Species](#species)
    - [Sightings](#sightings)
-   - [Media](#media)
+   - [Identify](#identify)
    - [Search/Explore](#searchexplore)
 2. [Third-Party APIs](#third-party)
 
@@ -46,31 +46,17 @@ Use a refresh token to obtain a new access token
 
 ---
 
-#### Users
+#### User
 
-**GET /v1/users/me**  
-Get the current logged-in user’s information  
+**GET /v1/user/{user_id}**  
+Get user’s dashboard information  
 
 **Response Fields**
 | Key          | Type   | Description |
 | :---         | :---   | :--- |
-| name         | String | User’s full name |
-| email        | String | User’s email address |
-| profile_pic  | URL    | Profile picture URL |
-| phone        | String | Phone number |
-
----
-
-**PATCH /v1/users/me**  
-Update the current user’s profile/settings  
-
-**Request Parameters**
-| Key          | Container | Type   | Description |
-| :---         | :---      | :---   | :--- |
-| name         | JSON      | String | Updated full name |
-| email        | JSON      | String | Updated email address |
-| profile_pic  | JSON      | URL    | Updated profile picture URL |
-| phone        | JSON      | String | Updated phone number |
+| total_sightings| Int | User’s total number of sightings |
+| total_species  | Int    | total number of species the user has sighted |
+| flashcards        | List[FlashcardInfo] | FlashcardInfo for every sighted species |
 
 ---
 
@@ -86,6 +72,20 @@ Get details of a species
 | english_name  | String | English/common name |
 | description   | String | Description of the species |
 | other_sources | Array  | Links to other references |
+
+---
+
+**GET /v1/species/{id}/img**  
+Get details and image of a species  
+
+**Response Fields**
+| Key           | Type   | Description |
+| :---          | :---   | :--- |
+| species       | String | Scientific name |
+| english_name  | String | English/common name |
+| description   | String | Description of the species |
+| other_sources | Array  | Links to other references |
+| main_image | string  | Image URL |
 
 ---
 
@@ -164,32 +164,22 @@ Delete a sighting (author or admin only)
 
 ---
 
-#### Media
+#### Identify
 
-**POST /v1/media/uploads**  
-Request a pre-signed upload URL (returns key and upload address)  
+**POST /v1/identify/photo**  
+Request a pre-signed upload URL (returns label and wiki_data)  
 
 **Request Parameters**
 | Key       | Container | Type   | Description |
 | :---      | :---      | :---   | :--- |
-| filename  | JSON      | String | Name of the file to upload |
-| filetype  | JSON      | String | MIME type of the file |
+| filename  | JSON      | String | Name of the image to upload |
 
 **Response**
-- `upload_url` – URL to upload the file  
-- `key` – Storage key for the file  
+- `label` – Animal name  
+- `wiki_data` – Wikipedia summary, image, and other resources 
 
 ---
 
-**POST /v1/media/confirm**  
-Confirm that uploads have completed and are usable  
-
-**Request Parameters**
-| Key   | Container | Type   | Description |
-| :---  | :---      | :---   | :--- |
-| key   | JSON      | String | Storage key returned from /uploads |
-
----
 
 #### Search / Explore
 
