@@ -6,6 +6,7 @@
    - [Sightings](#sightings)
    - [Identify](#identify)
    - [Search/Explore](#searchexplore)
+   - [Routing](#routing)
 2. [Third-Party APIs](#third-party)
 
 ---
