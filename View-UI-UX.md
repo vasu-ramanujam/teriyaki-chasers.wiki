@@ -2,6 +2,13 @@
 <img width="868" height="856" alt="image" src="https://github.com/user-attachments/assets/973021be-1ec8-4b7d-b969-e86170487d44" />
 
 # UI/UX Design
+General Design Links:
+* [Top-Level ContentView](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/ContentView.swift)
+* [Custom Tab Bar](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/CustomTabBar.swift)
+* [Custom UI Styles](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/CustomUIStyles.swift)
+
+The ContentView controls the flow between the different pages that correspond to the main features of our app. The custom tab bar we designed is displayed on every page and can be used to navigate to the different pages at any point in time. The custom styles are just some styling that we abstracted for frequent reuse throughout the entire app.
+
 ## Map Screen (home page)
 <img width="1566" height="580" alt="image" src="https://github.com/user-attachments/assets/33e9d664-fdfc-4200-a81c-c8bbf4ad6895" />
 
