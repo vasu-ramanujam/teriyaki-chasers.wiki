@@ -1,6 +1,5 @@
 ## Table of Contents
 1. [Custom API endpoints](#custom-api-endpoints)
-   - [Auth](#auth)
    - [User](#user)
    - [Species](#species)
    - [Sightings](#sightings)
@@ -13,40 +12,6 @@
 ---
 
 ### Custom API endpoints
-
-#### Auth (not implemented)
-
-**POST /v1/auth/register**  
-Register a new account, return user info and tokens  
-
-**Request Parameters**
-| Key      | Container | Type   | Description |
-| :---     | :---      | :---   | :--- |
-| username | JSON      | String | Username the user has chosen |
-| password | JSON      | String | Password the user has chosen |
-
----
-
-**POST /v1/auth/login**  
-Log in to obtain an access token and refresh token  
-
-**Request Parameters**
-| Key      | Container | Type   | Description |
-| :---     | :---      | :---   | :--- |
-| username | JSON      | String | The user’s username |
-| password | JSON      | String | The user’s password |
-
----
-
-**POST /v1/auth/refresh**  
-Use a refresh token to obtain a new access token  
-
-**Request Parameters**
-| Key           | Container | Type   | Description |
-| :---          | :---      | :---   | :--- |
-| refresh_token | JSON      | String | Refresh token provided during login |
-
----
 
 #### User
 
