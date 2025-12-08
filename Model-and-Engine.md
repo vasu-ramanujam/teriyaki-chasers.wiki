@@ -19,14 +19,7 @@ We are implementing the AR functionality using Unity with AR Foundation, which a
 <img width="606" height="411" alt="openai architecture" src="https://github.com/user-attachments/assets/fcb3ea8e-7cde-4ef8-afe0-6ddbeb899283" />
 
 Our image/audio identification system uses up-to-date LLM to ensure reliable species identification. The workflow begins by sending user-uploaded images or audio files to OpenAI's GPT-4 API as the primary identification service. If OpenAI returns a confident result, we immediately return that identification to the user.
-
-
-<img width="897" height="508" alt="Screenshot 2025-10-01 at 22 18 29" src="https://github.com/user-attachments/assets/971c7a86-e686-48ec-b522-85a8f78e4378" />
-<img width="814" height="265" alt="image" src="https://github.com/user-attachments/assets/c0e87a40-1dda-442c-aed2-d6c7e41d4c0e" />
-
-However, when OpenAI's confidence is insufficient or the API fails entirely, we leverage specialized wildlife APIs as fallbacks: iNaturalist API for image identification (community-verified wildlife database) and NatureLM Audio API for audio identification (real-time BirdNET technology with confidence scores and location-based probability). This approach ensures we always return the most accurate identification possible by comparing results and choosing the highest confidence score. 
-<br><br>
-As a final fallback for development and testing, we return mock data when all APIs fail, maintaining a consistent user experience while providing real AI-powered identification in production. This architecture balances cost-effectiveness (OpenAI only when needed), accuracy (specialized APIs for wildlife), and reliability (multiple fallbacks) to deliver the best possible species identification for our Animal Explorer app.
+If the LLM identification fails, we return a failure tag to inform the frontend, maintaining a consistent user experience while providing real AI-powered identification in production. This architecture balances cost-effectiveness (OpenAI only when needed), accuracy (combine both image and audio identification), and reliability (fallback) to deliver the best possible species identification for our Animal Explorer app.
 
 ## Animal Information Retrieval
 Once the application has successfully classified the animal in question (via image/sound), the species name of the animal can be used to make a request to the [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/). The API can return a summary of that species' page or the entire HTML of the page which can be parsed for the desired information if the summary does not contain it. The summary API endpoint will contain a link to an image for that page, which can also be retrieved and displayed to the user.
