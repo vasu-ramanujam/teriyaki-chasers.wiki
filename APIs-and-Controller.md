@@ -8,6 +8,7 @@
    - [Search/Explore](#searchexplore)
    - [Routing](#routing)
 2. [Third-Party APIs](#third-party)
+3. [Subsystems](#subsystems)
 
 ---
 
@@ -280,4 +281,11 @@ Find sightings near a route
 | lat | JSON      | Float | latitude of sighting |
 | lon | JSON      | Float | longitude of sighting |
 | detour_cost | JSON      | Int | cost of taking detour to sighting |
+
+#### Subsystems
+The iOS portion of our app integrates with the following platform subsystems to manage hardware interactions and system services:  
+1. ARKit: Manages the localization and camera of the device and handles coordinate conversion between GPS data and the AR space. Uses the Coordinator class to listen for state changes. Mainly used to initialize an ARGeoTrackingConfiguration that returns one of the following states (notAvailable, initializing, localized) that will determine what gets displayed in the ARView.
+2. CoreLocation: Provides raw GPS coordinates for the current device. Used to calculate distance to next waypoint and compass bearing (arrow) calculations. The app polls `LocationManagerViewModel` for current coordinates. Returns `CLLocationCoordinate2D` and 'CLLocationDirection' object.
+3. RealityKit: Handles the rendering of 3D assets, such as waypoints or text entities and physics interactions. The app subscribes to the SceneEvents.Update event, which runs once per frame (60fps). It returns a "Frame Updated" signal that will be used to compute changes, such as arrow rotation.
+4. MapKit: Provides directions given a path (of waypoints). Used to generate a route in Map mode and create breadcrumbs to help users navigate to the next waypoint in AR mode.
 
