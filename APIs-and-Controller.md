@@ -154,7 +154,7 @@ Create a new sighting record
 #### Identify
 
 **POST /v1/identify/photo**  
-Request a pre-signed upload URL (returns label and wiki_data)  
+Request a pre-signed upload URL (returns label, species-id and wiki_data)  
 
 **Request Parameters**
 | Key       | Container | Type   | Description |
@@ -163,13 +163,13 @@ Request a pre-signed upload URL (returns label and wiki_data)
 
 **Response**
 - `label` – Animal name  
-- 'species_id' - Species ID for database
+- `species_id` - Species ID for database
 - `wiki_data` – Wikipedia summary, image, and other resources 
 
 ---
 
 **POST /v1/identify/audio**  
-Request a pre-signed upload URL (returns label and wiki_data)  
+Request a pre-signed upload URL (returns label, species-id and wiki_data)  
 
 **Request Parameters**
 | Key       | Container | Type   | Description |
@@ -178,7 +178,23 @@ Request a pre-signed upload URL (returns label and wiki_data)
 
 **Response**
 - `label` – Animal name  
-- 'species_id' - Species ID for database
+- `species_id` - Species ID for database
+- `wiki_data` – Wikipedia summary, image, and other resources 
+
+---
+
+**POST /v1/identify/photo-audio**  
+Request two pre-signed upload URLs (returns label, species-id and wiki_data)  
+
+**Request Parameters**
+| Key       | Container | Type   | Description |
+| :---      | :---      | :---   | :--- |
+| filename  | JSON      | String | Name of the image file to upload |
+| filename  | JSON      | String | Name of the audio file to upload |
+
+**Response**
+- `label` – Animal name  
+- `species_id` - Species ID for database
 - `wiki_data` – Wikipedia summary, image, and other resources 
 
 ---
