@@ -4,7 +4,7 @@
    - [Species](#species)
    - [Sightings](#sightings)
    - [Identify](#identify)
-   - [Search/Explore](#search-/-explore)
+   - [Search/Explore](#search-explore)
    - [Validate](#validate)
    - [Routing](#routing)
 2. [Subsystems](#subsystems)
