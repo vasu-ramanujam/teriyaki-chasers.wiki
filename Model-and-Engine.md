@@ -19,6 +19,7 @@ We are implementing the AR functionality using Unity with AR Foundation, which a
 <img width="606" height="411" alt="openai architecture" src="https://github.com/user-attachments/assets/fcb3ea8e-7cde-4ef8-afe0-6ddbeb899283" />
 
 Our image/audio identification system uses up-to-date LLM to ensure reliable species identification. The workflow begins by sending user-uploaded images or audio files to OpenAI's GPT-4 API as the primary identification service. If OpenAI returns a confident result, we immediately return that identification to the user.
+<br>
 If the LLM identification fails, we return a failure tag to inform the frontend, maintaining a consistent user experience while providing real AI-powered identification in production. This architecture balances cost-effectiveness (OpenAI only when needed), accuracy (combine both image and audio identification), and reliability (fallback) to deliver the best possible species identification for our Animal Explorer app.
 
 ## Animal Information Retrieval
