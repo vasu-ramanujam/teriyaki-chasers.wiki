@@ -7,7 +7,7 @@ I primarily dealt with the implementation of Augmented Reality (AR) for our Swif
 
 Xingge Li
 
-Ran Qiu
+Ran Qiu: I contributed to the development of our backend infrastructure, with a primary focus on building reliable species-identification services. I implemented both the image- and audio-based recognition pipelines using the OpenAI API, ensuring consistent output formats and robust error handling for downstream components. I also designed and integrated our Wikipedia-query module, enabling the backend to automatically fetch validated animal images and structured species information to support the app’s educational features.
 
 Edgar(Zicong) Zhang
 
