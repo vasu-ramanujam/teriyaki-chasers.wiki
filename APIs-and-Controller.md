@@ -6,8 +6,7 @@
    - [Identify](#identify)
    - [Search/Explore](#searchexplore)
    - [Routing](#routing)
-2. [Third-Party APIs](#third-party)
-3. [Subsystems](#subsystems)
+2. [Subsystems](#subsystems)
 
 ---
 
@@ -228,6 +227,23 @@ Return live spatial density heatmap data for the species
 | Key       | Container | Type   | Description |
 | :---      | :---      | :---   | :--- |
 | timeframe | JSON      | String | Optional timeframe for density map |
+
+---
+
+#### Validate
+
+**POST /v1/animalsearch/validate-name**  
+Return whether the animal name that user is searching is validate 
+
+**Request Parameters**
+| Key    | Type   | Description |
+| :---    | :---   | :--- |
+| name      | String | Animal name that user is searching |
+
+**Response**
+- `name` – Animal name that user is searching
+- `is_valid ` – True if it's a valid animal name, false if not
+
 
 ---
 
