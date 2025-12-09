@@ -59,7 +59,7 @@ Users had no issues with this part of the UX during testing. As such, we have ke
 Github Links:
 * [View Model for Posting](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/ViewModels/PostViewModel.swift)
 * [Audio Recording View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/AudioRecordingView.swift)
-* [Views for Adding Media, Identifying Animals, and Posting](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift)
+* [Views for Adding Media and Identifying Animals](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift#L1-L289)
 * [Species View to display info about identified species](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/SpeciesView.swift)
 
 
