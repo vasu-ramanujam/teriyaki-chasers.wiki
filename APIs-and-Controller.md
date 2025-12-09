@@ -379,6 +379,13 @@ Find sightings near a route
 | lon | JSON      | Float | longitude of sighting |
 | detour_cost | JSON      | Int | cost of taking detour to sighting |
 
+### OpenAI Text API
+### <https://platform.openai.com/docs/api-reference/chat>
+Sends text to OpenAI's GPT-4o-mini model for animal name validation.
+**Implementation:** [Call to OpenAI's API]
+**Model Used:** `gpt-4o-mini`
+The OpenAI Text API is used to validate whether a given name is a valid English common name for a real animal species. Used in `/v1/animal-search/validate-name` endpoint.
+
 #### Subsystems
 The iOS portion of our app integrates with the following platform subsystems to manage hardware interactions and system services:  
 1. ARKit: Manages the localization and camera of the device and handles coordinate conversion between GPS data and the AR space. Uses the Coordinator class to listen for state changes. Mainly used to initialize an ARGeoTrackingConfiguration that returns one of the following states (notAvailable, initializing, localized) that will determine what gets displayed in the ARView.
