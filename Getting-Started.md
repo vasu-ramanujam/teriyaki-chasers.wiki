@@ -3,7 +3,7 @@ Documentation on how to build and run your project.
 
 # 3rd Party Dependencies
 
-- [Swit MapKit Module](https://developer.apple.com/documentation/mapkit/)
+- [Swift MapKit Module](https://developer.apple.com/documentation/mapkit/)
 - Unity with AR foundation
 - image classification:
   - [OpenAI API (Image)](https://platform.openai.com/docs/guides/images-vision?api-mode=responses)  
