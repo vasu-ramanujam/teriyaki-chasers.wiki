@@ -273,17 +273,25 @@ At least one media file (photo or audio) is required. Media files are uploaded t
 #### Identify
 
 **POST /v1/identify/photo**  
-Request a pre-signed upload URL (returns label, species-id and wiki_data)  
+Identifies wildlife species from an uploaded image using AI (GPT-4o vision model).
+
+**Request Format** 
+multipart/form-data
 
 **Request Parameters**
-| Key       | Container | Type   | Description |
-| :---      | :---      | :---   | :--- |
-| filename  | JSON      | String | Name of the image to upload |
+| Key       | Container     | Type   | Description |
+| :---      | :---          | :---   | :--- |
+| photo     | Multipart Form| File   | Image file to identify (JPG, PNG) |
 
 **Response**
 - `label` – Animal name  
 - `species_id` - Species ID for database
 - `wiki_data` – Wikipedia summary, image, and other resources 
+- `wiki_data.english_name` - English/common name from Wikipedia
+- `wiki_data.description` - Species description from Wikipedia
+- `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
+- `wiki_data.main_image` - URL to Wikipedia image
+
 
 ---
 
