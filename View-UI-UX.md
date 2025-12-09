@@ -1,5 +1,7 @@
 # UI/UX Overview
-<img width="868" height="856" alt="image" src="https://github.com/user-attachments/assets/973021be-1ec8-4b7d-b969-e86170487d44" />
+
+<img width="1035" height="560" alt="image" src="https://github.com/user-attachments/assets/53b22628-f858-452d-a253-1bd8849c20ed" />
+
 
 # UI/UX Design
 General Design Links:
@@ -9,26 +11,57 @@ General Design Links:
 
 The ContentView controls the flow between the different pages that correspond to the main features of our app. The custom tab bar we designed is displayed on most pages and can be used to navigate to the different pages of the UI. The custom styles are just some styling that we abstracted for frequent reuse throughout the entire app.
 
-## Map Screen (home page)
-<img width="1566" height="580" alt="image" src="https://github.com/user-attachments/assets/33e9d664-fdfc-4200-a81c-c8bbf4ad6895" />
+## Map Screen
+<img width="780" height="317" alt="image" src="https://github.com/user-attachments/assets/327cd3ec-2ece-443d-91ca-a44e9f3f9f80" />
 
-Users can look around on the map view to see sightings that are live, as well as see "high-volume areas" (HVA) that have had many historical posts in them. Users can select and view pins on the map to see details about the post or HVA. Users can filter the map by live or HVA sightings, as well as filter by species using the search bar. Pins can be added to a route that the user can then use to get directions to the points on the route (in a later flow). 
+This is the page that is displayed upon app startup. Users can look around on the map view to see sightings that are live, as well as see "high-volume areas" (HVA) that have had many historical posts in them. Users can select and view pins on the map to see details about the post or HVA. Users can filter the map by live or HVA sightings, as well as filter by species using the search bar. Pins can be added to a route that the user can then use to get directions to the points on the route (in a later flow). 
 
 This screen saw the most changes from our usability tests. We changed the search bar to say "filter by species." Several users were confused about what exactly the search bar did and were unclear that it was a way to filter, so we made it more explicit. We moved the list of selected route pins to the route screen (more details next), in favor of a small check next to selected markers on this screen. This reduced clutter and helped the users navigate the screen better. Lastly, we added a "last updated" line to the screen so that the users were more confident that the sightings were live, as there was confusion about this in testing.
 
+Github Links:
+* [Sighting Map View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/SightingMapView.swift)
+* [Sighting Map View-Model](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/ViewModels/SightingMapViewModel.swift)
+* [Search Bar](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/SearchBarView.swift)
+
+## Viewing Sighting Pin (and HVA Pin) Information
+<img width="636" height="359" alt="image" src="https://github.com/user-attachments/assets/25eb524f-ef90-4a7d-8e73-cf86c55ee57b" />
+
+
+When users click on a sighting pin or High Volume Area pin in the [Sighting Map](#map-screen), information about the sighting pin or the high-volume area is displayed. For high-volume areas, aggregate statistics about the area are displayed as well as a list of the sightings that make up the HVA. Users can click on a sighting within this link to view its information. These pages also contain a button to add either the sighting pin or the HVA pin to the route. For HVA pins, clicking on a sighting within it will still display the "Add High-volume Area to Route" button. During tests, users did not have much trouble with this feature, so we did not change it.
+
+
+Github Links:
+* [Sighting Pin Information View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/SightingPinInformationView.swift)
+* [High-Volume Area Pin Information View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/HVAPinInformationView)
+* [View-Model for Pin Information Views](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/ViewModels/SightingPinInformationViewModel.swift)
+
+
 ## Route and Directions View
-<img width="1200" height="532" alt="image" src="https://github.com/user-attachments/assets/425953d5-b344-42da-ad21-74da44e0320e" />
+<img width="961" height="325" alt="image" src="https://github.com/user-attachments/assets/1283e067-6fe9-4457-939a-cd138f71f956" />
 
 Here, users can view all of the pins they have added to their route and generate directions to go to these waypoints. Once they have generated these directions, they can navigate to the destination and even use an AR mode to see where the sighting was taken from in real space! Clicking on the pin in AR mode will display information about the sighting to the user.
 
 Having the route pins listed here gives one concise location for the users to find them and modify the route from this screen. During tests, users did not have much trouble with routing features, so we kept it mostly the same. Notably, the route can still be generated from the main map view to reduce the number of clicks needed to start the navigation.
 
+Github Links:
+* [Route Stack View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/RouteStackView.swift)
+* [AR View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/ARView.swift)
+* [Directions View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/DirectionsView.swift)
+* [View-Model for Route](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/ViewModels/RouteViewModel.swift)
+
 ## Identification Page
-<img width="1696" height="428" alt="image" src="https://github.com/user-attachments/assets/51676809-3ea8-4c25-8328-9ab82339bc73" />
+<img width="969" height="503" alt="image" src="https://github.com/user-attachments/assets/58a0aefe-670c-4f49-adb6-032aa24dd3ab" />
 
 Here, the users can upload an image or audio of an animal that they see and send it to our backend to classify it. They must have at least one of two types of media, but only one is needed for identification. After identifying the animal, the app will display some facts and info about the animal to the user. Clicking on the post sighting button will take the user to the flow to create a new post (seen later). 
 
 Users had no issues with this part of the UX during testing. As such, we have kept our initial drafts as the users found the flow to be intuitive.
+
+Github Links:
+* [View Model for Posting](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/ViewModels/PostViewModel.swift)
+* [Audio Recording View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/AudioRecordingView.swift)
+* [Views for Adding Media, Identifying Animals, and Posting](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift)
+* [Species View to display info about identified species](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/SpeciesView.swift)
+
 
 ## Creating a Post
 GitHub links: ([Post View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift#L290-L423))
