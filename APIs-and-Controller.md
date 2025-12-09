@@ -26,6 +26,7 @@ Get user’s dashboard information
 | total_species  | Int    | total number of species the user has sighted |
 | flashcards        | List[FlashcardInfo] | FlashcardInfo for every sighted species |
 
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/user.py#L11-L63)
 
 ---
 
