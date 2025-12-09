@@ -13,7 +13,10 @@ Corresponding source code: [Stage 1](https://github.com/vasu-ramanujam/teriyaki-
 ## Routing Architecture
 The application uses the [Swift MapKit module](https://developer.apple.com/documentation/mapkit/) to render the map and capture user interactions. Users select waypoints (animal sightings) by tapping on the map, which are collected and stored as geographic coordinates when other users upload sightings. Upon selecting multiple sightings (waypoints), the app calculates the optimal route and returns a polyline for each segment of the route. The app then overlays them on the map to visually represent the route between the selected waypoints. When the user chooses to "start navigation," another map view will load centered on the user's location that follows them as they move, updating the route to show the user directions in real time. Additionally, users can see step-by-step directions for their current route segment.
 
-[Corresponding source code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py)
+Corresponding source code:
+* [Routing View Model](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/0ff228580c03e8577668b8b16b419b9994ae2899/ios/wildlifeFinder/wildlifeFinder/ViewModels/RouteViewModel.swift)
+* [Function to generate a route](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/0ff228580c03e8577668b8b16b419b9994ae2899/ios/wildlifeFinder/wildlifeFinder/ViewModels/RouteViewModel.swift#L25-L56)
+* [Helper models](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/0ff228580c03e8577668b8b16b419b9994ae2899/ios/wildlifeFinder/wildlifeFinder/Models/Route.swift)
 
 
 ## AR Kit
