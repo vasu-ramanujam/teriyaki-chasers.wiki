@@ -83,6 +83,7 @@ Get details and image of a species
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py#L153-L176)
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L163-L167)
+
 ---
 
 **GET /v1/species/{species_name}/image**  
@@ -95,6 +96,7 @@ Returns Wiki image link for a species
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py#L178-L184)
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L216-L222)
+
 ---
 
 #### Sightings
