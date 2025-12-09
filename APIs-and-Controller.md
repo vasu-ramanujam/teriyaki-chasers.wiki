@@ -103,6 +103,7 @@ Returns Wiki image link for a species
 Retrieves detailed information about a specific sighting by ID.
 
 **Implementation:** [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L19-L50)
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L284-L288)
 
 **Endpoint:** `GET /v1/sightings/{sighting_id}`
 
@@ -157,6 +158,7 @@ Retrieves detailed information about a specific sighting by ID.
 Retrieves sightings filtered by area, species, time range, and/or username.
 
 **Implementation:** [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L52-L132)
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L262-L282)
 
 **Endpoint:** `POST /v1/sightings/`
 
@@ -216,6 +218,7 @@ At least one filter parameter must be provided. Results are ordered by most rece
 Creates a new wildlife sighting with optional photo and audio media.
 
 **Implementation:** [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L134-L243)
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L378-L414)
 
 **Endpoint:** `POST /v1/sightings/create`
 
@@ -304,7 +307,7 @@ multipart/form-data
    - `wiki_data.main_image` - URL to Wikipedia image
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py#L174-L194)
-
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L311-L329)
 
 ---
 
@@ -326,6 +329,7 @@ Identifies wildlife species from an uploaded audio recording using AI (GPT-4o-au
    - `wiki_data.main_image` - URL to Wikipedia image
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py#L197-L228)
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L331-L349)
 
 ---
 
@@ -352,6 +356,7 @@ Formatted in JSON
    - `wiki_data.main_image` - URL to Wikipedia image
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py#L231-L277)
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L351-L375)
 
 ---
 
@@ -370,6 +375,7 @@ Return whether the animal name that user is searching is validate
 - `is_valid ` – True if it's a valid animal name, false if not
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/animalsearch.py#L88-L100)
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L424-L437)
 
 ---
 
