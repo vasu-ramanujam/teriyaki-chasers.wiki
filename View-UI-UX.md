@@ -73,7 +73,8 @@ GitHub links: ([Post View](https://github.com/vasu-ramanujam/teriyaki-chasers/bl
 * [View Model for Post Flow](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/ViewModels/PostViewModel.swift)
 
 
-<img width="680" height="838" alt="image" src="https://github.com/user-attachments/assets/701f9b16-ca26-40d0-89cb-9c3204988188" />
+<img width="775" height="467" alt="image" src="https://github.com/user-attachments/assets/4f907321-24af-42c4-9bcf-66fd151e22fc" />
+
 
 On this page, the users can create a post using the animal they just classified in the previous page. The identification flow moves directly into this flow when the user clicks "Post Sighting." The user can add a caption, remove media from the post, and set the visibility of the post to either "public" or "anonymous."
 
