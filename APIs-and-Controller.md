@@ -400,7 +400,7 @@ Sends text to OpenAI's GPT-4o-mini model for animal name validation. Used in `/v
 
 Sends species name to Wikipedia API and returns species information including description, image, and external links. Used to enrich species data in the application.
 
-#### Subsystems
+### Subsystems
 The iOS portion of our app integrates with the following platform subsystems to manage hardware interactions and system services:  
 1. ARKit: Manages the localization and camera of the device and handles coordinate conversion between GPS data and the AR space. Uses the Coordinator class to listen for state changes. Mainly used to initialize an ARGeoTrackingConfiguration that returns one of the following states (notAvailable, initializing, localized) that will determine what gets displayed in the ARView.
 2. CoreLocation: Provides raw GPS coordinates for the current device. Used to calculate distance to next waypoint and compass bearing (arrow) calculations. The app polls `LocationManagerViewModel` for current coordinates. Returns `CLLocationCoordinate2D` and 'CLLocationDirection' object.
