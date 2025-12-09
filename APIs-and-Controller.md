@@ -15,7 +15,7 @@
 
 #### User
 
-**GET /v1/user/{user_id}**  
+**GET /v1/user/{username}**  
 Get user’s dashboard information  
 
 **Response Fields**
