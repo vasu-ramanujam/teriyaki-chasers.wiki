@@ -315,20 +315,27 @@ Identifies wildlife species from an uploaded audio recording using AI (GPT-4o-au
 ---
 
 **POST /v1/identify/photo-audio**  
-Request two pre-signed upload URLs (returns label, species-id and wiki_data)  
+Identifies wildlife species using both image and audio.
+
+**Request Format** 
+multipart/form-data (files are uploaded as binary data)
 
 **Request Parameters**
 | Key       | Container | Type   | Description |
 | :---      | :---      | :---   | :--- |
-| filename  | JSON      | String | Name of the image file to upload |
-| filename  | JSON      | String | Name of the audio file to upload |
+| photo  | Multipart Form      | File | Image file to identify (JPG, PNG) |
+| audio  | Multipart Form      | File | Audio file to identify (WAV, MP3)|
 
 **Response**
+Formatted in JSON
 - `label` – Animal name  
 - `species_id` - Species ID for database
 - `wiki_data` – Wikipedia summary, image, and other resources 
+   - `wiki_data.english_name` - English/common name from Wikipedia
+   - `wiki_data.description` - Species description from Wikipedia
+   - `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
+   - `wiki_data.main_image` - URL to Wikipedia image
 
----
 
 #### Validate
 
