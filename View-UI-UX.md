@@ -86,7 +86,7 @@ GitHub links: ([Search View](https://github.com/vasu-ramanujam/teriyaki-chasers/
 * [Search Result View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/AnimalSearchView.swift#L73-L140)
 * [Search Bar View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/SearchBarView.swift)
 
-<img width="974" height="582" alt="image" src="https://github.com/user-attachments/assets/3c98aba6-2dd6-492f-9317-5bb126dbcc86" />
+<img width="481" height="475" alt="image" src="https://github.com/user-attachments/assets/efe1a376-3729-4630-a53c-f9798c80ab8b" />
 
 The animal search page is very simple and allows users to look up a Species of animal and learn about it. By clicking the search bar, users can input the name of an animal (common or scientific), and the app will retrieve facts about it.
 
@@ -98,7 +98,7 @@ GitHub links: ([Dashboard View](https://github.com/vasu-ramanujam/teriyaki-chase
 * [Flash Card Screen](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/Views/FlashcardView.swift)
 * [View Model for the Dashboard](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/b8d56fc481af9c5636ddad3b23994f04620dbaff/ios/wildlifeFinder/wildlifeFinder/ViewModels/DashboardViewModel.swift)
 
-<img width="1080" height="852" alt="image" src="https://github.com/user-attachments/assets/95560feb-32ad-441a-a8cb-3558f9645e34" />
+<img width="743" height="492" alt="image" src="https://github.com/user-attachments/assets/6ac1ae5a-12ae-45f9-892c-39bb5a795da8" />
 
 Last (but certainly not least!), we have our user dashboard. On this page, users can see aggregate stats about their account (number of species seen and total sightings) as well as a log of their sighting posts and a flashcard with generic info for each species they have sighted.
 
