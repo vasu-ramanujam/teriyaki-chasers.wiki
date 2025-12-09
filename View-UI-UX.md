@@ -58,8 +58,12 @@ Users had no issues with this part of the UX during testing. As such, we have ke
 
 Github Links:
 * [View Model for Posting](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/ViewModels/PostViewModel.swift)
+* [View for Overall Identification Path](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift#L3-L21)
+* [Initial View to add Picture/Sound](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift#L22-L170)
 * [Audio Recording View](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/AudioRecordingView.swift)
-* [Views for Adding Media and Identifying Animals](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift#L1-L289)
+* [Audio Playback Component](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/Components/AudioPlaybackView.swift)
+* [Image Selection/Camera Component](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/Components/ImagePicker.swift)
+* [View to Display Identified Species](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/PostFlowView.swift#L182-L289)
 * [Species View to display info about identified species](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/8326898189b528364c8d081aa44863f80c49cb3d/ios/wildlifeFinder/wildlifeFinder/Views/SpeciesView.swift)
 
 
