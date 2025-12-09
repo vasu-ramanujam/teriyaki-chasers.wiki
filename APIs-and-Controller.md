@@ -100,52 +100,184 @@ Returns Wiki image link for a species
 
 #### Sightings
 
-**POST /v1/sightings/**  
-Filter and list sightings by map area/species/time, etc.  
+### Get Sighting Details
+
+Retrieves detailed information about a specific sighting by ID.
+
+**Implementation:** [Link to source code](app/routers/sightings.py)
+
+**Endpoint:** `GET /v1/sightings/{sighting_id}`
 
 **Request Parameters**
-| Key         | Container | Type   | Description |
-| :---        | :---      | :---   | :--- |
-| area        | JSON      | String | Map area identifier |
-| species_id  | JSON      | Int    | Species ID filter |
-| start_time  | JSON      | String | Filter start time |
-| end_time    | JSON      | String | Filter end time |
-| username    | JSON      | String | Filter by username |
+
+| Key         | Container | Type   | Description           |
+| ----------- | --------- | ------ | --------------------- |
+| sighting_id | URL       | string | Unique sighting ID    |
+
+**Returns**
+
+| Key        | Container | Type    | Description                                    |
+| ---------- | --------- | ------- | ---------------------------------------------- |
+| id         | JSON      | int     | Sighting ID                                    |
+| species    | JSON      | string  | Scientific name of species observed            |
+| location   | JSON      | string  | Location in "lat,lon" format                   |
+| time       | JSON      | string  | Time of sighting in ISO format                 |
+| username   | JSON      | string  | User's display name                            |
+| is_private | JSON      | boolean | Whether the post is private or public          |
+| caption    | JSON      | string  | Optional caption for the sighting              |
+| media_url  | JSON      | string  | Optional S3 URL for image                      |
+| audio_url  | JSON      | string  | Optional S3 URL for audio                      |
+
+**Response Codes**
+
+| Code | Description          |
+| ---- | -------------------- |
+| 200  | Success              |
+| 404  | Sighting not found   |
+| 500  | Server error         |
+
+**JSON Example**
+
+```json
+{
+  "id": 123456,
+  "species": "Turdus migratorius",
+  "location": "42.2808,-83.7430",
+  "time": "2024-01-15T10:30:00Z",
+  "username": "wildlife_enthusiast",
+  "is_private": false,
+  "caption": "Spotted in the park this morning!",
+  "media_url": "https://s3.amazonaws.com/bucket/sightings/photos/...",
+  "audio_url": null
+}
+```
 
 ---
 
-**GET /v1/sightings/{id}**  
-Get details of a single sighting  
+### Get Filtered Sightings
 
-**Response Fields**
-| Key         | Type   | Description |
-| :---        | :---   | :--- |
-| id          | Int    | Sighting ID |
-| species     | String | Species observed |
-| location    | String | Location of sighting |
-| time        | String | Time of sighting |
-| username    | String | username of poster |
-| is_private    | Bool | whether sighting is posted privately |
-| caption    | String | caption posted by user |
-| media_url    | String | string URL to sighting image |
-| audio_url    | String | string URL to sighting audio |
+Retrieves sightings filtered by area, species, time range, and/or username.
+
+**Implementation:** [Link to source code](app/routers/sightings.py)
+
+**Endpoint:** `POST /v1/sightings/`
+
+**Request Parameters**
+
+| Key         | Container | Type    | Description                                    |
+| ----------- | --------- | ------- | ---------------------------------------------- |
+| area        | JSON      | string  | Bounding box: "west,south,east,north"          |
+| species_id  | JSON      | int     | Filter by species ID                           |
+| start_time  | JSON      | string  | Start time in ISO format                       |
+| end_time    | JSON      | string  | End time in ISO format                         |
+| username    | JSON      | string  | Filter by username                             |
+
+At least one filter parameter must be provided. Results are ordered by most recent and limited to 100 sightings.
+
+**Returns**
+
+| Key    | Container | Type            | Description                    |
+| ------ | --------- | --------------- | ------------------------------ |
+| items  | JSON      | List[Sighting]  | List of matching sightings     |
+
+**Response Codes**
+
+| Code | Description          |
+| ---- | -------------------- |
+| 200  | Success              |
+| 400  | Invalid parameters   |
+| 500  | Server error         |
+
+**JSON Example**
+
+```json
+{
+  "items": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440000",
+      "species_id": 1,
+      "lat": 42.2808,
+      "lon": -83.7430,
+      "taken_at": "2024-01-15T10:30:00Z",
+      "is_private": false,
+      "username": "wildlife_enthusiast",
+      "media_thumb_url": "https://s3.amazonaws.com/...",
+      "media_url": "https://s3.amazonaws.com/...",
+      "caption": "Spotted in the park!",
+      "created_at": "2024-01-15T10:30:00Z"
+    }
+  ]
+}
+```
 
 ---
 
-**POST /v1/sightings/create**  
-Create a new sighting record  
+
+### Create Sighting
+
+Creates a new wildlife sighting with optional photo and audio media.
+
+**Implementation:** [Link to source code](app/routers/sightings.py)
+
+**Endpoint:** `POST /v1/sightings/create`
 
 **Request Parameters**
-| Key         | Container | Type   | Description |
-| :---        | :---      | :---   | :--- |
-| species_id  | JSON      | Int    | ID of the species observed |
-| lat    | JSON      | Float | latitude of sighting location|
-| lon    | JSON      | Float | longitude of sighting location|
-| is_private |JSON   | Bool | whether sighting is posted privately |
-| username |JSON   | String | username of poster |
-| caption |JSON   | String | caption posted by user |
-| photo       | JSON      | String | Name of the image uploaded to sighting |
-| audio       | JSON      | String | Name of the audio uploaded to sighting |
+
+| Key        | Container      | Type    | Description                                    |
+| ---------- | -------------- | ------- | ---------------------------------------------- |
+| species_id | Multipart Form | int     | ID of the species                              |
+| lat        | Multipart Form | float   | Latitude                                       |
+| lon        | Multipart Form | float   | Longitude                                      |
+| is_private | Multipart Form | boolean | Whether the sighting is private (default: false) |
+| username   | Multipart Form | string  | User's display name                            |
+| caption    | Multipart Form | string  | Optional caption for the sighting              |
+| photo      | Multipart Form | File    | Optional image file (JPG, PNG)                 |
+| audio      | Multipart Form | File    | Optional audio file (WAV, MP3)                |
+
+At least one media file (photo or audio) is required. Media files are uploaded to AWS S3 or stored locally if S3 is not configured.
+
+**Returns**
+
+| Key         | Container | Type    | Description                                    |
+| ----------- | --------- | ------- | ---------------------------------------------- |
+| id          | JSON      | string  | Unique sighting ID                             |
+| species_id  | JSON      | int     | Species ID                                    |
+| lat         | JSON      | float   | Latitude                                      |
+| lon         | JSON      | float   | Longitude                                     |
+| taken_at    | JSON      | string  | Time when sighting was taken                   |
+| is_private  | JSON      | boolean | Whether the sighting is private                |
+| username    | JSON      | string  | User's display name                            |
+| caption     | JSON      | string  | Optional caption                               |
+| media_url   | JSON      | string  | S3 URL for image (if provided)                 |
+| audio_url   | JSON      | string  | S3 URL for audio (if provided)                 |
+| created_at  | JSON      | string  | Timestamp when sighting was created            |
+
+**Response Codes**
+
+| Code | Description          |
+| ---- | -------------------- |
+| 200  | Success              |
+| 400  | Invalid parameters   |
+| 404  | Species not found    |
+| 500  | Server error         |
+
+**JSON Example**
+
+```json
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "species_id": 1,
+  "lat": 42.2808,
+  "lon": -83.7430,
+  "taken_at": "2024-01-15T10:30:00Z",
+  "is_private": false,
+  "username": "wildlife_enthusiast",
+  "caption": "Beautiful morning sighting!",
+  "media_url": "https://s3.amazonaws.com/bucket/sightings/photos/uuid_filename.jpg",
+  "audio_url": null,
+  "created_at": "2024-01-15T10:30:00Z"
+}
+```
 
 
 
