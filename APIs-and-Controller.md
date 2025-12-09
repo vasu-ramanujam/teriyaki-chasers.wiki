@@ -301,6 +301,8 @@ multipart/form-data
    - `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
    - `wiki_data.main_image` - URL to Wikipedia image
 
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py#L174-L194)
+
 
 ---
 
@@ -320,6 +322,8 @@ Identifies wildlife species from an uploaded audio recording using AI (GPT-4o-au
    - `wiki_data.description` - Species description from Wikipedia
    - `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
    - `wiki_data.main_image` - URL to Wikipedia image
+
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py#L197-L228)
 
 ---
 
@@ -345,6 +349,9 @@ Formatted in JSON
    - `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
    - `wiki_data.main_image` - URL to Wikipedia image
 
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py#L231-L277)
+
+---
 
 #### Validate
 
@@ -360,6 +367,7 @@ Return whether the animal name that user is searching is validate
 - `name` – Animal name that user is searching
 - `is_valid ` – True if it's a valid animal name, false if not
 
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/animalsearch.py#L88-L100)
 
 ---
 
@@ -374,6 +382,8 @@ Creates a route from start to endpoint
 | :---      | :---      | :---   | :--- |
 | start | JSON      | String | start routepoint of latitude and longitude |
 | end | JSON      | String | end routepoint of latitude and longitude |
+
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py#L44-L76)
 
 ---
 
@@ -394,6 +404,10 @@ Find sightings near a route
 | lat | JSON      | Float | latitude of sighting |
 | lon | JSON      | Float | longitude of sighting |
 | detour_cost | JSON      | Int | cost of taking detour to sighting |
+
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py#L78-L135)
+
+---
 
 ####  OpenAI Text API
 
