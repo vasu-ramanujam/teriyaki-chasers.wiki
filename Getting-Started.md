@@ -19,40 +19,49 @@ Documentation on how to build and run your project.
 
 Simulator: Select an iPhone simulator → Run (⌘R), The simulator can reach http://localhost:8000 directly. Physical device: Ensure the device and your laptop are on the same network. Set BACKEND_BASE_URL_DEBUG to your laptop’s LAN IP (e.g., http://192.168.1.20:8000).
 
-### Backend Setup
+Backend Setup
+Install Dependencies
 
-1. **Install Dependencies**
-   ```bash
-   cd backend
-   python3 -m venv .venv
-   source .venv/bin/activate
-   pip install -r requirements.txt
-   ```
+cd backend
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+Database Setup
 
-2. **Database Setup**
-   ```bash
-   # Install PostgreSQL with PostGIS
-   brew install postgresql postgis
-   brew services start postgresql
-   
-   # Create database
-   createdb animal_explorer
-   psql -d animal_explorer -c "CREATE EXTENSION IF NOT EXISTS postgis;"
-   ```
+# Install PostgreSQL with PostGIS  
+brew install postgresql postgis  
+brew services start postgresql  
+# Create database  
+createdb animal_explorer  
+psql -d animal_explorer -c "CREATE EXTENSION IF NOT EXISTS postgis;"
+For AWS RDS (Optional - Cloud Production):
 
-3. **Environment Configuration**
-   ```bash
-   cp env.example .env
-   # Edit .env with your database URL and API keys
-   ```
+Create RDS PostgreSQL instance in AWS Console
+Configure security group to allow connections (port 5432)
+Get RDS endpoint and credentials
+Initialize: python3 init_rds_db.py
+Test connection: python3 test_rds_connection.py
+Environment Configuration
 
-4. **Run Backend**
-   ```bash
-   uvicorn app.main:app --reload --port 8000
-   ```
+cp env.example .env
+# Edit .env with your database URL and API keys
+For AWS RDS, add to .env:
 
-### Backend Development
-```bash
+RDS_HOST=your-rds-endpoint.region.rds.amazonaws.com
+RDS_PORT=5432
+RDS_DATABASE=animal_explorer
+RDS_USERNAME=your_db_username
+RDS_PASSWORD=your_db_password
+For AWS S3 (Required for media storage), add to .env:
+
+AWS_ACCESS_KEY_ID=your_aws_access_key_here
+AWS_SECRET_ACCESS_KEY=your_aws_secret_key_here
+AWS_REGION=us-east-2
+AWS_S3_BUCKET_NAME=teriyaki-chasers-wildlife-media
+Run Backend
+
+uvicorn app.main:app --reload --port 8000
+Backend Development
 # Install development dependencies
 pip install alembic httpx black isort
 
@@ -65,5 +74,3 @@ pytest
 # Format code
 black app/
 isort app/
-```
-
