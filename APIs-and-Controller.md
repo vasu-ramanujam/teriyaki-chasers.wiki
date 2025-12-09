@@ -296,17 +296,21 @@ multipart/form-data
 ---
 
 **POST /v1/identify/audio**  
-Request a pre-signed upload URL (returns label, species-id and wiki_data)  
+Identifies wildlife species from an uploaded audio recording using AI (GPT-4o-audio-preview model).
 
 **Request Parameters**
 | Key       | Container | Type   | Description |
 | :---      | :---      | :---   | :--- |
-| filename  | JSON      | String | Name of the audio file to upload |
+| audio  | Multipart Form      | File | Audio file to identify (WAV, MP3, or other audio formats) |
 
 **Response**
 - `label` – Animal name  
 - `species_id` - Species ID for database
 - `wiki_data` – Wikipedia summary, image, and other resources 
+- `wiki_data.english_name` - English/common name from Wikipedia
+- `wiki_data.description` - Species description from Wikipedia
+- `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
+- `wiki_data.main_image` - URL to Wikipedia image
 
 ---
 
