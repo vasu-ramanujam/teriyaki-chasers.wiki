@@ -19,6 +19,8 @@ The application uses the [Swift MapKit module](https://developer.apple.com/docum
 ## AR Kit
 We are implementing the AR functionality using Unity with AR Foundation, which allows us to build once in Unity and deploy across both iOS and Android. Within our app, the navigation starts in a 2D map view where users can select a sighting pin. Once a pin is selected, the system displays the route similar to Google Maps, and a bottom button appears to switch into AR mode. When the user taps this option, the Unity engine activates the device camera and overlays the route directly onto the real-world surroundings using AR Foundation’s plane detection and anchors. As the user navigates, the AR system continuously tracks their position and orientation to ensure arrows and path markers remain aligned with the environment. Additionally, we implement a flashcard functionality: at pre-defined GPS or visual anchor points along the route, AR Foundation triggers an overlay card that provides extra information or context about the sighting. This ensures users not only navigate intuitively but also engage with educational or contextual content in real time. Our AR engine interacts directly with the mapping module (for live route data) and the UI module (for displaying the toggle button and flashcards), ensuring a smooth switch between map and AR navigation modes.
 
+[Corresponding source code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/0ff228580c03e8577668b8b16b419b9994ae2899/ios/wildlifeFinder/wildlifeFinder/Views/ARView.swift)
+
 ## Animal Classification
 <img width="606" height="411" alt="openai architecture" src="https://github.com/user-attachments/assets/fcb3ea8e-7cde-4ef8-afe0-6ddbeb899283" />
 
