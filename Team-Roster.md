@@ -13,7 +13,7 @@ Edgar(Zicong) Zhang
 
 Owen Davis
 
-Xiaolan Zhou
+Xiaolan Zhou: On the backend, I extended schemas and routers to support optional media URLs for photos and audio, added species management to ensure canonical species records and lookups, refreshed seed data with updated production samples, and wrote a cleanup script to remove sightings without media files. On the iOS frontend, I built a unified REST API service layer, integrated media fields throughout the app to display photos and audio recordings, implemented audio capture with recording UI and permissions, and added image capture with a photo picker. I built PostFlowView for posting sightings with species identification using photos, audio, or both, including species search before posting. I also enhanced SightingMapView to load real data in a 24-hour window, display all sightings with media, and improve location handling so the map auto-centers and locks based on live GPS. Finally, I wrote setup and run documentation to streamline onboarding, helping deliver end-to-end media support from capture through storage and display.
 
 Ishika Gupta:
 I led the initial AR debugging setup and conducted multiple usability tests and demos that shaped early design decisions. I researched sound and image-identification databases and evaluated AR APIs to determine the most feasible technical path. In team meetings, I contributed to designing the frontend schema and aligning it with feature and backend requirements. Throughout the project, I helped drive clear communication by contributing to presentations, documenting progress, and ensuring deadlines were met, strengthening both our workflow and final deliverables.
