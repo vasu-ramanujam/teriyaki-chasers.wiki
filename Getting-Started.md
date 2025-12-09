@@ -3,15 +3,12 @@ Documentation on how to build and run your project.
 
 # 3rd Party Dependencies
 
-- [Google Maps SDK](https://developers.google.com/maps/documentation/ios-sdk) ([GitHub link](https://github.com/googlemaps/ios-maps-sdk))
-- [Google Directions API](https://developers.google.com/maps/documentation/directions/overview)
+- [Swit MapKit Module](https://developer.apple.com/documentation/mapkit/)
 - Unity with AR foundation
 - image classification:
   - [OpenAI API (Image)](https://platform.openai.com/docs/guides/images-vision?api-mode=responses)  
-  - [iNaturalist API](https://www.inaturalist.org/pages/api+reference)
 - sound classification (also start with Open API):
   - [OpenAI API (Audio)](https://platform.openai.com/docs/guides/audio)  
-  - [NatureLM API](https://earthspecies.github.io/naturelm-audio-demo/) 
 - [Wikipedia REST API for animal information](https://en.wikipedia.org/api/rest_v1/)
 
 
