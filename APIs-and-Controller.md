@@ -318,38 +318,6 @@ Request two pre-signed upload URLs (returns label, species-id and wiki_data)
 
 ---
 
-#### Search / Explore
-
-**GET /v1/search**  
-Unified search (species/users/sightings)  
-
-**Request Parameters**
-| Key     | Container | Type   | Description |
-| :---    | :---      | :---   | :--- |
-| query   | JSON      | String | Search string |
-
----
-
-**GET /v1/areas/{tile_id}/top-species**  
-Get the most common species in a given area  
-
-**Request Parameters**
-| Key       | Container | Type   | Description |
-| :---      | :---      | :---   | :--- |
-| timeframe | JSON      | String | Optional timeframe for live sightings |
-
----
-
-**GET /v1/species/{id}/heatmap**  
-Return live spatial density heatmap data for the species  
-
-**Request Parameters**
-| Key       | Container | Type   | Description |
-| :---      | :---      | :---   | :--- |
-| timeframe | JSON      | String | Optional timeframe for density map |
-
----
-
 #### Validate
 
 **POST /v1/animalsearch/validate-name**  
