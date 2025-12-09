@@ -379,23 +379,19 @@ Find sightings near a route
 | lon | JSON      | Float | longitude of sighting |
 | detour_cost | JSON      | Int | cost of taking detour to sighting |
 
-### OpenAI Text API
+####  OpenAI Text API
 
-### <https://platform.openai.com/docs/api-reference/chat>
+##### <https://platform.openai.com/docs/api-reference/chat>
 
 Sends text to OpenAI's GPT-4o-mini model for animal name validation. Used in `/v1/animal-search/validate-name` endpoint.
 
-**Implementation:** [Call to OpenAI's API]
-
 **Model Used:** `gpt-4o-mini`
 
-## Wikipedia REST API
+#### Wikipedia REST API
 
-### <https://www.mediawiki.org/wiki/API:REST_API>
+##### <https://www.mediawiki.org/wiki/API:REST_API>
 
 Sends species name to Wikipedia API and returns species information including description, image, and external links. Used to enrich species data in the application.
-
-**Implementation:** [Call to Wikipedia's API]
 
 #### Subsystems
 The iOS portion of our app integrates with the following platform subsystems to manage hardware interactions and system services:  
