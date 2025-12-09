@@ -9,7 +9,7 @@ Xingge Li
 
 Ran Qiu: I contributed to the development of our backend infrastructure, with a primary focus on building reliable species-identification services. I implemented both the image- and audio-based recognition pipelines using the OpenAI API, ensuring consistent output formats and robust error handling for downstream components. I also designed and integrated our Wikipedia-query module, enabling the backend to automatically fetch validated animal images and structured species information to support the app’s educational features.
 
-Edgar(Zicong) Zhang
+Edgar(Zicong) Zhang：
 I led initial backend development, setting up the Flask framework and a local PostgreSQL database with mock data for initial API testing. I implemented the view sightings API with custom filtering and the post sightings API handling user-specific data (species identification, GPS coordinates, timestamps, etc.). As the project evolved, I migrated the system to AWS RDS for database storage (species and sightings databases) and AWS S3 for image and audio storage, enabling multi-user data storage and access.
 
 Owen Davis
