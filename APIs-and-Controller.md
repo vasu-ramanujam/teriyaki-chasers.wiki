@@ -359,6 +359,7 @@ Formatted in JSON
    - `wiki_data.main_image` - URL to Wikipedia image
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py#L231-L277)
+
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L351-L375)
 
 ---
@@ -378,6 +379,7 @@ Return whether the animal name that user is searching is validate
 - `is_valid ` – True if it's a valid animal name, false if not
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/animalsearch.py#L88-L100)
+
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L424-L437)
 
 ---
@@ -395,6 +397,7 @@ Creates a route from start to endpoint
 | end | JSON      | String | end routepoint of latitude and longitude |
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py#L44-L76)
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L293-L309)
 
 ---
 
@@ -417,7 +420,7 @@ Find sightings near a route
 | detour_cost | JSON      | Int | cost of taking detour to sighting |
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py#L78-L135)
-[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L293-L309)
+
 ---
 ### Third party APIs
 
