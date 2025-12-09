@@ -45,6 +45,7 @@ Gets species from search query
 
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py#L128-L141)
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/ios/wildlifeFinder/wildlifeFinder/Services/APIService.swift#L237-L248)
+
 ---
 
 **GET /v1/species/id/{species_id}**  
