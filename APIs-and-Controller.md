@@ -101,7 +101,7 @@ Returns Wiki image link for a species
 
 Retrieves detailed information about a specific sighting by ID.
 
-**Implementation:** [Link to source code](app/routers/sightings.py)
+**Implementation:** [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L19-L50)
 
 **Endpoint:** `GET /v1/sightings/{sighting_id}`
 
@@ -155,7 +155,7 @@ Retrieves detailed information about a specific sighting by ID.
 
 Retrieves sightings filtered by area, species, time range, and/or username.
 
-**Implementation:** [Link to source code](app/routers/sightings.py)
+**Implementation:** [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L52-L132)
 
 **Endpoint:** `POST /v1/sightings/`
 
@@ -214,7 +214,7 @@ At least one filter parameter must be provided. Results are ordered by most rece
 
 Creates a new wildlife sighting with optional photo and audio media.
 
-**Implementation:** [Link to source code](app/routers/sightings.py)
+**Implementation:** [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L134-L243)
 
 **Endpoint:** `POST /v1/sightings/create`
 
