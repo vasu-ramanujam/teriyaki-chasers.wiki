@@ -41,6 +41,8 @@ Gets species from search query
 | :---          | :---   | :--- |
 | items       | [Species] | list of Species objects that matches the query |
 
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py#L128-L141)
+
 ---
 
 **GET /v1/species/id/{species_id}**  
@@ -59,6 +61,8 @@ Get a species given its ID
 | other_sources | Array  | Links to other references |
 | created_at  | DateTime | when the species object was created |
 
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py#L143-L151)
+
 
 ---
 
@@ -74,6 +78,8 @@ Get details and image of a species
 | other_sources | Array  | Links to other references |
 | main_image | string  | Image URL |
 
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py#L153-L176)
+
 ---
 
 **GET /v1/species/{species_name}/image**  
@@ -83,6 +89,8 @@ Returns Wiki image link for a species
 | Key           | Type   | Description |
 | :---          | :---   | :--- |
 | link       | String | link to Wikipedia image of species |
+
+[Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py#L178-L184)
 
 ---
 
