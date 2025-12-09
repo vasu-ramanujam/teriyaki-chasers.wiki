@@ -75,19 +75,6 @@ Get details and image of a species
 
 ---
 
-**GET /v1/species/autocomplete**  
-Autocomplete suggestions for species names by prefix  
-
-**Request Parameters**
-| Key       | Container | Type   | Description |
-| :---      | :---      | :---   | :--- |
-| query     | JSON      | String | Partial species name typed by user |
-
-**Response**
-- Array of matching species names
-
----
-
 **GET /v1/species/{species_name}/image**  
 Returns Wiki image link for a species  
 
