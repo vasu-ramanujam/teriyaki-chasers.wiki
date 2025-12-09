@@ -287,10 +287,10 @@ multipart/form-data
 - `label` – Animal name  
 - `species_id` - Species ID for database
 - `wiki_data` – Wikipedia summary, image, and other resources 
-- `wiki_data.english_name` - English/common name from Wikipedia
-- `wiki_data.description` - Species description from Wikipedia
-- `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
-- `wiki_data.main_image` - URL to Wikipedia image
+   - `wiki_data.english_name` - English/common name from Wikipedia
+   - `wiki_data.description` - Species description from Wikipedia
+   - `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
+   - `wiki_data.main_image` - URL to Wikipedia image
 
 
 ---
@@ -307,10 +307,10 @@ Identifies wildlife species from an uploaded audio recording using AI (GPT-4o-au
 - `label` – Animal name  
 - `species_id` - Species ID for database
 - `wiki_data` – Wikipedia summary, image, and other resources 
-- `wiki_data.english_name` - English/common name from Wikipedia
-- `wiki_data.description` - Species description from Wikipedia
-- `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
-- `wiki_data.main_image` - URL to Wikipedia image
+   - `wiki_data.english_name` - English/common name from Wikipedia
+   - `wiki_data.description` - Species description from Wikipedia
+   - `wiki_data.other_sources` - Links to Wikipedia page and Wikidata (if available)
+   - `wiki_data.main_image` - URL to Wikipedia image
 
 ---
 
