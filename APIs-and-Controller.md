@@ -7,7 +7,8 @@
    - [Search/Explore](#search--explore)
    - [Validate](#validate)
    - [Routing](#routing)
-2. [Subsystems](#subsystems)
+2. [Third party APIs](#third-party-apis)
+3. [Subsystems](#subsystems)
 
 ---
 
@@ -408,6 +409,7 @@ Find sightings near a route
 [Corresponding Code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py#L78-L135)
 
 ---
+### Third party APIs
 
 ####  OpenAI Text API
 
@@ -422,6 +424,8 @@ Sends text to OpenAI's GPT-4o-mini model for animal name validation. Used in `/v
 ##### <https://www.mediawiki.org/wiki/API:REST_API>
 
 Sends species name to Wikipedia API and returns species information including description, image, and external links. Used to enrich species data in the application.
+
+---
 
 ### Subsystems
 The iOS portion of our app integrates with the following platform subsystems to manage hardware interactions and system services:  
