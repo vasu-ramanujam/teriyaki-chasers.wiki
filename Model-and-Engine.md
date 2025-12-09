@@ -7,9 +7,13 @@ We built the engine to follow our story map end-to-end—Find/Observe → Route 
 
 For identification (Stage 3), the device uploads an image or audio clip to the Server, which sends it to the OpenAI API for classification. If an animal can be identified with confidence, the server returns the English common name of that animal. Otherwise, a failure tag will be returned. Once a species is confirmed, the server fetches a factsheet from the Wikipedia REST API (or other sources), writes the sighting to the Database, and returns the species card to the device—unlocking flashcards, updating XP/levels, and enabling share/group flows from the story map. In short, control flows left-to-right through device → server → adapters, while data flows back as routes, pins, IDs, and info cards that drive the MVP and stretch experiences.
 
+Corresponding source code: [Stage 1](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L19-L132), [Stage 2](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py), [Stage 3](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py), [Stage 4](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/sightings.py#L134-L243).
+
 
 ## Routing Architecture
 The application uses the [Swift MapKit module](https://developer.apple.com/documentation/mapkit/) to render the map and capture user interactions. Users select waypoints (animal sightings) by tapping on the map, which are collected and stored as geographic coordinates when other users upload sightings. Upon selecting multiple sightings (waypoints), the app calculates the optimal route and returns a polyline for each segment of the route. The app then overlays them on the map to visually represent the route between the selected waypoints. When the user chooses to "start navigation," another map view will load centered on the user's location that follows them as they move, updating the route to show the user directions in real time. Additionally, users can see step-by-step directions for their current route segment.
+
+[Corresponding source code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/routing.py)
 
 
 ## AR Kit
@@ -22,5 +26,9 @@ Our image/audio identification system uses up-to-date LLM to ensure reliable spe
 <br>
 If the LLM identification fails, we return a failure tag to inform the frontend, maintaining a consistent user experience while providing real AI-powered identification in production. This architecture balances cost-effectiveness (OpenAI only when needed), accuracy (combine both image and audio identification), and reliability (fallback) to deliver the best possible species identification for our Animal Explorer app.
 
+[Corresponding source code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/identify.py)
+
 ## Animal Information Retrieval
 Once the application has successfully classified the animal in question (via image/sound), the species name of the animal can be used to make a request to the [Wikipedia REST API](https://en.wikipedia.org/api/rest_v1/). The API can return a summary of that species' page or the entire HTML of the page which can be parsed for the desired information if the summary does not contain it. The summary API endpoint will contain a link to an image for that page, which can also be retrieved and displayed to the user.
+
+[Corresponding source code](https://github.com/vasu-ramanujam/teriyaki-chasers/blob/master/backend/app/routers/species.py)
